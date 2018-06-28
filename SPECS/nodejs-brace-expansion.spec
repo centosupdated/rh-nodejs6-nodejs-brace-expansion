@@ -9,7 +9,7 @@
 
 Name:		%{?scl_prefix}nodejs-brace-expansion
 Version:    1.1.5
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:	Brace expansion as known from sh/bash
 
 License:	MIT
@@ -60,6 +60,9 @@ tape test/*.js
 %{nodejs_sitelib}/%{packagename}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.1.5-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.1.5-1
 - Updated with script
 
